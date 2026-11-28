@@ -1,6 +1,6 @@
 Pseudocode
 
-Names: Jad Abou Ibrahim and Ahmad Taha  
+Names: Jad Abou Ibrahim 
 Function: `process_order(order_list)`
 
 1. If the order is empty, show an error.
@@ -12,7 +12,7 @@ Function: `process_order(order_list)`
 
 Flowchart
 
-Names: Jad Abou Ibrahim and Ahmad Taha  
+Names: Jad Abou Ibrahim 
 Function: `process_order(order_list)`
 
 ```mermaid
